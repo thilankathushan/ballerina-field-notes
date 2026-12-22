@@ -1,0 +1,1 @@
+{"quorum":2,"labels":["Tue 16:00","Thu 16:00"],"players":[{"id":"A","catcher":true,"slots":[1,1]},{"id":"B","catcher":false,"slots":[0,1]},{"id":"C","catcher":false,"slots":[0]},{"id":"D","catcher":false,"slots":[0]}]}
