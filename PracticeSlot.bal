@@ -8,6 +8,7 @@ type Player record {|
 |};
 type Poll record {|
     int quorum;
+    boolean generalPractice = false;
     boolean bullpen = false;
     string[] labels;
     Player[] players;
@@ -56,7 +57,7 @@ public function main(string raw) returns error? {
                 }
             }
         }
-        boolean covered = catchers > 0 && (!poll.bullpen || (pitchers > 0 && specialists >= 2));
+        boolean covered = poll.bullpen ? (catchers > 0 && pitchers > 0 && specialists >= 2) : (poll.generalPractice || catchers > 0);
         if covered && total >= poll.quorum && total >= best {
             if total > best {
                 choices = [];

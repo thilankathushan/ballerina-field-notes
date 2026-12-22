@@ -26,7 +26,7 @@ Each test runner compares an independent JavaScript calculation and the compiled
 ## Adapt the examples
 
 * [Route log](RouteAudit.json) — zero-based x and y, one sample per cardinal step or stop. Plates are red, blue, green or none. Optional blocked is an array of x/y objects. Width and height range from 1 to 256. Diagonal speed runs are outside scope.
-* [Practice poll](PracticeSlot.json) — use unique anonymous IDs, zero-based slot indices and a positive quorum. A catcher is required. Set bullpen to true and mark pitchers with pitcher set to true to require a separate pitcher.
+* [Practice poll](PracticeSlot.json) — use unique anonymous IDs, zero-based slot indices and a positive quorum. A catcher is required by default. Set generalPractice to true for attendance-only sessions. Bullpen mode takes priority. Run `node trial.mjs` after building PracticeSlot to reproduce a 20-player tie using placeholder slots. Set bullpen to true and mark pitchers with pitcher set to true to require a separate pitcher.
 
 ## Scope
 

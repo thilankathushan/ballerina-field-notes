@@ -20,6 +20,10 @@ Try raising the minimum to three in PracticeSlot.json. Tuesday reaches three wit
 
 The program scans the availability lists once per proposed time. This keeps the logic easy to inspect for a small squad. A league managing hundreds of sessions could instead index responses by slot, taking care to deduplicate votes before counting.
 
+## General practice without position constraints
+
+Set `"generalPractice":true` to compare attendance alone. In a separate check, 20 anonymous entries each selected both options. With quorum set to 20, both times qualified. The program preserved the tie, leaving the final choice to the organiser. Run `node trial.mjs` after compiling to reproduce the comparison with generic time labels. Bullpen mode takes priority if both flags are enabled.
+
 ## Can one player fill two roles?
 
 Set `"bullpen":true` and give player A the additional field `"pitcher":true`. Thursday now fails. A is the only person who can fill either role. Move the pitcher flag to B and Thursday qualifies again.
